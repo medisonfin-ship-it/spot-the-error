@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Workplace Changes вЂ” Vocabulary Practice</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --page:#e8e1cd; --paper:#fffbf0; --ink:#362e25; --muted:#625c49;
+  --line:#bcb39a; --green:#45633f; --on-green:#fff; --soft:#f3edda;
+  --mark:#f7dc86; --good:#276244; --bad:#a1362d; --dot:#d4ccb6;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page:#242723; --paper:#2e322a; --ink:#f7efdf; --muted:#dbd1b9;
+    --line:#7e7867; --green:#b7d5a5; --on-green:#182317; --soft:#3b4033;
+    --mark:#69572b; --good:#b5e3bf; --bad:#ffae9f; --dot:#383d34;
+  }
+}
+* { box-sizing:border-box; }
+body { margin:0; color:var(--ink); background:radial-gradient(var(--dot) 1px, transparent 1px) 0 0/24px 24px, var(--page); font:1rem/1.55 system-ui,sans-serif; }
+main { width:min(100% - 1.25rem, 42rem); margin:0 auto; padding:1rem 0 calc(5.5rem + env(safe-area-inset-bottom)); }
+header { padding:0 .4rem 1rem; }
+h1,h2 { margin:0; font-family:Georgia,serif; line-height:1.15; }
+h1 { font-size:clamp(1.85rem, 6vw, 2.45rem); }
+h2 { font-size:1.7rem; }
+header p,.intro { margin:.35rem 0 0; color:var(--muted); }
+section { padding:clamp(.85rem, 3vw, 1.5rem); background:var(--paper); border:1px solid var(--line); border-top:5px solid var(--green); border-radius:.35rem; box-shadow:0 6px 16px #211a1716; }
+.passage,.bank,.note { margin:1rem 0; background:var(--soft); border:1px solid var(--line); border-radius:.4rem; padding:.75rem; }
+.passage { line-height:2.45; }
+button,textarea { font:inherit; }
+button { min-height:44px; padding:.38rem .74rem; border:1px solid var(--green); border-radius:.35rem; background:var(--paper); color:var(--green); font-weight:650; cursor:pointer; }
+button.primary { background:var(--green); color:var(--on-green); }
+button.phrase { min-height:44px; padding:0 .19em; border:0; color:inherit; background:none; font-weight:inherit; line-height:1.3; }
+button.phrase[aria-pressed=true] { background:var(--mark); box-shadow:inset 0 -2px var(--green); }
+.note { border-color:var(--green); }
+.note p { margin:.2rem 0; }
+.bank,.controls,.tracker { display:flex; flex-wrap:wrap; gap:.4rem; }
+.bank { border-style:dashed; }
+.chip,.tracker button { border-radius:2rem; }
+.chip[aria-pressed=true],.gap { background:var(--mark); color:var(--ink); }
+.chip:disabled { text-decoration:line-through; opacity:.65; }
+.used[aria-pressed=true] { text-decoration:line-through; }
+.tracker button { min-width:44px; }
+.tracker button:disabled { opacity:.62; }
+.count { margin-bottom:.45rem; }
+.tracker { margin-bottom:.8rem; }
+.questions { padding-left:1.55rem; margin:.6rem 0 1rem; }
+.questions li { padding:.85rem 0; border-bottom:1px solid var(--line); }
+.questions li::marker { color:var(--green); font-weight:700; }
+.gap { min-width:7rem; max-width:100%; overflow-wrap:anywhere; border:0; border-bottom:2px solid currentColor; border-radius:.25rem .25rem 0 0; }
+textarea { display:block; width:100%; min-height:5.5rem; resize:vertical; padding:.55rem .65rem; border:1px solid var(--line); border-radius:.3rem; background:var(--paper); color:var(--ink); margin-bottom:.45rem; }
+.status { display:block; font-size:.92rem; font-weight:650; }
+.status:not(:empty) { margin-top:.4rem; }
+.good { color:var(--good); }
+.bad { color:var(--bad); }
+.model { margin:.4rem 0 0; }
+.tabs { position:fixed; z-index:1; inset:auto 0 0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.25rem; padding:.3rem .3rem calc(.3rem + env(safe-area-inset-bottom)); background:var(--page); border-top:1px solid var(--line); }
+.tabs button { padding:.3rem .15rem; background:var(--soft); color:var(--ink); border-color:var(--line); font-size:.95rem; }
+.tabs [aria-selected=true] { background:var(--paper); color:var(--green); box-shadow:inset 0 -3px var(--green); }
+:focus-visible { outline:2px solid var(--green); outline-offset:3px; }
+[hidden] { display:none !important; }
+@media print {
+  .tabs,.controls,.tracker,.count,.status { display:none; }
+  section[hidden] { display:block !important; }
+  section { box-shadow:none; break-inside:avoid; margin-bottom:1rem; }
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Workplace Changes</h1>
+  <p>Seven phrases to notice, use and paraphrase.</p>
+</header>
+<section id="notice" role="tabpanel" aria-labelledby="tab-notice">
+  <h2>Notice</h2>
+  <p class="intro">Read the story and tap the seven phrases from class to see what they mean.</p>
+  <div class="passage">When MayaвЂ™s team needed to <button class="phrase" data-term="0" aria-pressed="false">implement</button> a new booking system, they hoped it would improve <button class="phrase" data-term="1" aria-pressed="false">efficiency</button> and give staff more <button class="phrase" data-term="2" aria-pressed="false">flexibility</button> over their working hours. At first, the team struggled to <button class="phrase" data-term="3" aria-pressed="false">cope with</button> all the support requests. Maya had always <button class="phrase" data-term="4" aria-pressed="false">taken quick replies for granted</button>. Now she saw <button class="phrase" data-term="5" aria-pressed="false">a trade-off</button>: staff could choose their hours, but customers sometimes waited longer for a reply. To <button class="phrase" data-term="6" aria-pressed="false">make up for</button> the delays, the team added a daily support hour.</div>
+  <p class="count" id="notice-count" role="status">Found 0 of 7</p>
+  <div class="note" id="definition" role="status" hidden></div>
+  <div class="tracker" id="tracker" aria-label="Phrases found"></div>
+  <div class="controls">
+    <button class="primary" id="show-missed">Show me the ones I missed</button>
+    <button id="reset-notice">Start again</button>
+  </div>
+</section>
+<section id="gapfill" role="tabpanel" aria-labelledby="tab-gapfill" hidden>
+  <h2>Gapfill</h2>
+  <p class="intro">Tap a phrase, then tap a gap. Tap a filled gap to put the phrase back. Use each phrase once.</p>
+  <div class="bank" id="gap-bank" aria-label="Word bank"></div>
+  <ol class="questions" id="gaps"></ol>
+  <div class="controls">
+    <button class="primary" id="check-gaps">Check answers</button>
+    <button id="show-gaps">Show answers</button>
+    <button id="reset-gaps">Start again</button>
+  </div>
+  <p class="count" id="gap-count" role="status"></p>
+</section>
+<section id="paraphrase" role="tabpanel" aria-labelledby="tab-paraphrase" hidden>
+  <h2>Paraphrase</h2>
+  <p class="intro">Rewrite each sentence using a phrase from the box. Change as little as you can. Tap a phrase to cross it off once youвЂ™ve used it.</p>
+  <div class="bank" id="para-bank" aria-label="Word bank"></div>
+  <form id="paraphrases" autocomplete="off">
+    <ol class="questions" id="para-list"></ol>
+    <button type="reset">Start again</button>
+  </form>
+</section>
+<nav class="tabs" role="tablist" aria-label="Tasks">
+  <button id="tab-notice" role="tab" aria-selected="true" aria-controls="notice">Notice</button>
+  <button id="tab-gapfill" role="tab" aria-selected="false" aria-controls="gapfill" tabindex="-1">Gapfill</button>
+  <button id="tab-paraphrase" role="tab" aria-selected="false" aria-controls="paraphrase" tabindex="-1">Paraphrase</button>
+</nav>
+<script>
+'use strict';
+const terms = [
+  ['implement', 'To put a plan, decision or system into practice.'],
+  ['efficiency', 'The ability to work well without wasting time, money or energy.'],
+  ['flexibility', 'The ability to adjust to different needs or circumstances.'],
+  ['cope with', 'To manage a difficult situation.'],
+  ['take something for granted', 'To assume something will always be there or happen without giving it much thought.'],
+  ['a trade-off', 'A situation where you give up one benefit to gain another.'],
+  ['make up for something', 'To do something that compensates for a problem or loss.']
+];
+const gaps = [
+  ['The extra day of holiday should ', ' the weekend we had to work.', 'make up for'],
+  ['The company plans to ', ' the new safety rules next month.', 'implement'],
+  ['The new software improved ', ' by reducing the time needed to process each order.', 'efficiency'],
+  ['ThereвЂ™s ', ' between a lower price and a faster delivery time.', 'a trade-off'],
+  ['How do small teams ', ' sudden increases in demand?', 'cope with'],
+  ['We often ', ' until the Wi-Fi stops working.', 'take a good connection for granted'],
+  ['Working from home gives me more ', ' to arrange medical appointments.', 'flexibility']
+];
+const paraphrases = [
+  ['The team will put the new booking system into practice on Monday.',
+   'The team will implement the new booking system on Monday.', /\bimplement\b/i],
+  ['The new software helps the team work with less wasted time.',
+   'The new software improves the teamвЂ™s efficiency.', /\befficiency\b/i],
+  ['The new schedule makes it easier for us to change our working hours.',
+   'The new schedule gives us more flexibility in our working hours.', /\bflexibility\b/i],
+  ['The team struggled to deal with the rush of orders.',
+   'The team struggled to cope with the rush of orders.', /\bcope with\b/i],
+  ['We assumed the office would always be quiet and barely thought about it.',
+   'We took the quiet office for granted.', /\b(?:take|takes|taking|took|taken)\b.+\bfor granted\b/i],
+  ['If we want a faster delivery, we have to pay more.',
+   'ThereвЂ™s a trade-off between delivery speed and cost.', /\btrade[\s\u2010\u2011-]?off\b/i],
+  ['To compensate for the delay, the company offered a discount.',
+   'To make up for the delay, the company offered a discount.', /\b(?:make|makes|made|making) up for\b/i]
+];
+const byId = id => document.getElementById(id);
+function button(label, action, className = '') {
+  const element = document.createElement('button');
+  element.type = 'button';
+  element.className = className;
+  element.textContent = label;
+  element.addEventListener('click', action);
+  return element;
+}
+function status() {
+  const element = document.createElement('span');
+  element.className = 'status';
+  element.setAttribute('role', 'status');
+  return element;
+}
+function setStatus(element, message, tone = '') {
+  element.className = ('status ' + tone).trim();
+  element.textContent = message;
+}
+const tabs = [...document.querySelectorAll('[role=tab]')];
+function selectTab(selected) {
+  tabs.forEach(tab => {
+    const active = tab === selected;
+    tab.setAttribute('aria-selected', String(active));
+    tab.tabIndex = active ? 0 : -1;
+    byId(tab.getAttribute('aria-controls')).hidden = !active;
+  });
+  window.scrollTo(0, 0);
+}
+tabs.forEach((tab, index) => {
+  tab.addEventListener('click', () => selectTab(tab));
+  tab.addEventListener('keydown', event => {
+    const next = {ArrowLeft:(index + 2) % 3, ArrowRight:(index + 1) % 3, Home:0, End:2}[event.key];
+    if (next === undefined) return;
+    event.preventDefault();
+    selectTab(tabs[next]);
+    tabs[next].focus();
+  });
+});
+const phrases = [...document.querySelectorAll('.phrase')];
+const found = new Set();
+const definition = byId('definition');
+function showDefinition(index) {
+  const title = document.createElement('strong');
+  const meaning = document.createElement('p');
+  [title.textContent, meaning.textContent] = terms[index];
+  definition.replaceChildren(title, meaning);
+  definition.hidden = false;
+}
+function updateNotice() {
+  phrases.forEach((phrase, index) => {
+    phrase.setAttribute('aria-pressed', String(found.has(index)));
+    tracker[index].disabled = !found.has(index);
+    tracker[index].setAttribute('aria-label', found.has(index) ? terms[index][0] : 'Phrase ' + (index + 1) + ', not found yet');
+  });
+  byId('notice-count').textContent = 'Found ' + found.size + ' of ' + terms.length;
+  byId('show-missed').disabled = found.size === terms.length;
+}
+const tracker = phrases.map((phrase, index) => {
+  phrase.addEventListener('click', () => {
+    found.add(index);
+    updateNotice();
+    showDefinition(index);
+  });
+  return button(String(index + 1), () => showDefinition(index));
+});
+byId('tracker').append(...tracker);
+byId('show-missed').addEventListener('click', () => {
+  const missed = terms.filter((_, index) => !found.has(index));
+  terms.forEach((_, index) => found.add(index));
+  const notes = missed.map(([term, meaning]) => {
+    const line = document.createElement('p');
+    const title = document.createElement('strong');
+    title.textContent = term;
+    line.append(title, ' вЂ” ' + meaning);
+    return line;
+  });
+  definition.replaceChildren(...notes);
+  definition.hidden = false;
+  updateNotice();
+});
+byId('reset-notice').addEventListener('click', () => {
+  found.clear();
+  definition.hidden = true;
+  updateNotice();
+});
+updateNotice();
+
+let selectedWord = null;
+const fills = gaps.map(() => null);
+const wordOrder = [3,0,6,2,5,4,1];
+const chips = wordOrder.map(index => {
+  const chip = button(gaps[index][2], () => {
+    selectedWord = selectedWord === index ? null : index;
+    updateGaps();
+  }, 'chip');
+  byId('gap-bank').append(chip);
+  return chip;
+});
+const gapRows = gaps.map(([before, after], index) => {
+  const row = document.createElement('li');
+  const slot = button('вЂ¦', () => {
+    if (fills[index] !== null) fills[index] = null;
+    else if (selectedWord !== null) {
+      fills[index] = selectedWord;
+      selectedWord = null;
+    } else {
+      byId('gap-count').textContent = 'Choose a phrase from the box first.';
+      return;
+    }
+    setStatus(feedback, '');
+    byId('gap-count').textContent = '';
+    updateGaps();
+  }, 'gap');
+  const feedback = status();
+  row.append(before, slot, after, feedback);
+  byId('gaps').append(row);
+  return {slot, feedback};
+});
+function updateGaps() {
+  chips.forEach((chip, position) => {
+    const index = wordOrder[position];
+    chip.disabled = fills.includes(index);
+    chip.setAttribute('aria-pressed', String(selectedWord === index));
+  });
+  gapRows.forEach(({slot}, index) => {
+    const value = fills[index];
+    slot.textContent = value === null ? 'вЂ¦' : gaps[value][2];
+    slot.setAttribute('aria-label', 'Gap ' + (index + 1) + ': ' + (value === null ? 'empty' : slot.textContent));
+  });
+}
+byId('check-gaps').addEventListener('click', () => {
+  gapRows.forEach(({feedback}, index) => {
+    const value = fills[index];
+    if (value === index) setStatus(feedback, 'Correct', 'good');
+    else if (value === null) setStatus(feedback, 'Add a phrase', 'bad');
+    else setStatus(feedback, 'Try again', 'bad');
+  });
+  byId('gap-count').textContent = fills.filter((value, index) => value === index).length + ' of 7 correct';
+});
+byId('show-gaps').addEventListener('click', () => {
+  selectedWord = null;
+  gapRows.forEach(({feedback}, index) => {
+    fills[index] = index;
+    setStatus(feedback, '');
+  });
+  updateGaps();
+  byId('gap-count').textContent = 'Answers shown.';
+});
+byId('reset-gaps').addEventListener('click', () => {
+  fills.fill(null);
+  selectedWord = null;
+  gapRows.forEach(({feedback}) => setStatus(feedback, ''));
+  byId('gap-count').textContent = '';
+  updateGaps();
+});
+updateGaps();
+
+const paraChips = [5,2,0,6,1,4,3].map(index => {
+  const chip = button(terms[index][0], () => {
+    chip.setAttribute('aria-pressed', String(chip.getAttribute('aria-pressed') !== 'true'));
+  }, 'chip used');
+  chip.setAttribute('aria-pressed', 'false');
+  byId('para-bank').append(chip);
+  return chip;
+});
+const paraRows = paraphrases.map(([prompt, modelAnswer, target], index) => {
+  const row = document.createElement('li');
+  const input = document.createElement('textarea');
+  input.rows = 3;
+  input.defaultValue = prompt;
+  input.setAttribute('aria-label', 'Your sentence ' + (index + 1));
+  input.setAttribute('autocapitalize', 'none');
+  input.spellcheck = false;
+  const feedback = status();
+  const model = document.createElement('p');
+  model.className = 'model';
+  model.textContent = modelAnswer;
+  model.hidden = true;
+  const check = () => {
+    const answer = input.value.trim().replace(/\s+/g, ' ');
+    if (target.test(answer)) setStatus(feedback, 'Target phrase found. Compare your sentence with the model.', 'good');
+    else setStatus(feedback, answer ? 'Try using a phrase from the box.' : 'Write your sentence first.', 'bad');
+  };
+  const show = button('Model answer', () => {
+    model.hidden = !model.hidden;
+    show.setAttribute('aria-expanded', String(!model.hidden));
+  });
+  model.id = 'model-' + index;
+  show.setAttribute('aria-controls', model.id);
+  const clear = () => {
+    setStatus(feedback, '');
+    model.hidden = true;
+    show.setAttribute('aria-expanded', 'false');
+  };
+  clear();
+  const controls = document.createElement('div');
+  controls.className = 'controls';
+  controls.append(button('Check', check, 'primary'), show, button('Reset', () => {
+    input.value = prompt;
+    clear();
+  }));
+  input.addEventListener('input', () => setStatus(feedback, ''));
+  input.addEventListener('keydown', event => {
+    if (event.key !== 'Enter' || !(event.ctrlKey || event.metaKey)) return;
+    event.preventDefault();
+    check();
+  });
+  row.append(input, controls, feedback, model);
+  byId('para-list').append(row);
+  return clear;
+});
+byId('paraphrases').addEventListener('submit', event => event.preventDefault());
+byId('paraphrases').addEventListener('reset', () => {
+  paraRows.forEach(clear => clear());
+  paraChips.forEach(chip => chip.setAttribute('aria-pressed', 'false'));
+});
+</script>
+</body>
+</html>
