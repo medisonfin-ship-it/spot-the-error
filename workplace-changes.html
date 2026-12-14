@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>Workplace Changes вЂ” Vocabulary Practice</title>
+<title>Workplace Changes — Vocabulary Practice</title>
 <style>
 :root {
   color-scheme: light dark;
@@ -78,7 +78,7 @@ textarea { display:block; width:100%; min-height:5.5rem; resize:vertical; paddin
 <section id="notice" role="tabpanel" aria-labelledby="tab-notice">
   <h2>Notice</h2>
   <p class="intro">Read the story and tap the seven phrases from class to see what they mean.</p>
-  <div class="passage">When MayaвЂ™s team needed to <button class="phrase" data-term="0" aria-pressed="false">implement</button> a new booking system, they hoped it would improve <button class="phrase" data-term="1" aria-pressed="false">efficiency</button> and give staff more <button class="phrase" data-term="2" aria-pressed="false">flexibility</button> over their working hours. At first, the team struggled to <button class="phrase" data-term="3" aria-pressed="false">cope with</button> all the support requests. Maya had always <button class="phrase" data-term="4" aria-pressed="false">taken quick replies for granted</button>. Now she saw <button class="phrase" data-term="5" aria-pressed="false">a trade-off</button>: staff could choose their hours, but customers sometimes waited longer for a reply. To <button class="phrase" data-term="6" aria-pressed="false">make up for</button> the delays, the team added a daily support hour.</div>
+  <div class="passage">When Maya’s team needed to <button class="phrase" data-term="0" aria-pressed="false">implement</button> a new booking system, they hoped it would improve <button class="phrase" data-term="1" aria-pressed="false">efficiency</button> and give staff more <button class="phrase" data-term="2" aria-pressed="false">flexibility</button> over their working hours. At first, the team struggled to <button class="phrase" data-term="3" aria-pressed="false">cope with</button> all the support requests. Maya had always <button class="phrase" data-term="4" aria-pressed="false">taken quick replies for granted</button>. Now she saw <button class="phrase" data-term="5" aria-pressed="false">a trade-off</button>: staff could choose their hours, but customers sometimes waited longer for a reply. To <button class="phrase" data-term="6" aria-pressed="false">make up for</button> the delays, the team added a daily support hour.</div>
   <p class="count" id="notice-count" role="status">Found 0 of 7</p>
   <div class="note" id="definition" role="status" hidden></div>
   <div class="tracker" id="tracker" aria-label="Phrases found"></div>
@@ -101,7 +101,7 @@ textarea { display:block; width:100%; min-height:5.5rem; resize:vertical; paddin
 </section>
 <section id="paraphrase" role="tabpanel" aria-labelledby="tab-paraphrase" hidden>
   <h2>Paraphrase</h2>
-  <p class="intro">Rewrite each sentence using a phrase from the box. Change as little as you can. Tap a phrase to cross it off once youвЂ™ve used it.</p>
+  <p class="intro">Rewrite each sentence using a phrase from the box. Change as little as you can. Tap a phrase to cross it off once you’ve used it.</p>
   <div class="bank" id="para-bank" aria-label="Word bank"></div>
   <form id="paraphrases" autocomplete="off">
     <ol class="questions" id="para-list"></ol>
@@ -128,7 +128,7 @@ const gaps = [
   ['The extra day of holiday should ', ' the weekend we had to work.', 'make up for'],
   ['The company plans to ', ' the new safety rules next month.', 'implement'],
   ['The new software improved ', ' by reducing the time needed to process each order.', 'efficiency'],
-  ['ThereвЂ™s ', ' between a lower price and a faster delivery time.', 'a trade-off'],
+  ['There’s ', ' between a lower price and a faster delivery time.', 'a trade-off'],
   ['How do small teams ', ' sudden increases in demand?', 'cope with'],
   ['We often ', ' until the Wi-Fi stops working.', 'take a good connection for granted'],
   ['Working from home gives me more ', ' to arrange medical appointments.', 'flexibility']
@@ -137,7 +137,7 @@ const paraphrases = [
   ['The team will put the new booking system into practice on Monday.',
    'The team will implement the new booking system on Monday.', /\bimplement\b/i],
   ['The new software helps the team work with less wasted time.',
-   'The new software improves the teamвЂ™s efficiency.', /\befficiency\b/i],
+   'The new software improves the team’s efficiency.', /\befficiency\b/i],
   ['The new schedule makes it easier for us to change our working hours.',
    'The new schedule gives us more flexibility in our working hours.', /\bflexibility\b/i],
   ['The team struggled to deal with the rush of orders.',
@@ -145,7 +145,7 @@ const paraphrases = [
   ['We assumed the office would always be quiet and barely thought about it.',
    'We took the quiet office for granted.', /\b(?:take|takes|taking|took|taken)\b.+\bfor granted\b/i],
   ['If we want a faster delivery, we have to pay more.',
-   'ThereвЂ™s a trade-off between delivery speed and cost.', /\btrade[\s\u2010\u2011-]?off\b/i],
+   'There’s a trade-off between delivery speed and cost.', /\btrade[\s\u2010\u2011-]?off\b/i],
   ['To compensate for the delay, the company offered a discount.',
    'To make up for the delay, the company offered a discount.', /\b(?:make|makes|made|making) up for\b/i]
 ];
@@ -223,7 +223,7 @@ byId('show-missed').addEventListener('click', () => {
     const line = document.createElement('p');
     const title = document.createElement('strong');
     title.textContent = term;
-    line.append(title, ' вЂ” ' + meaning);
+    line.append(title, ' — ' + meaning);
     return line;
   });
   definition.replaceChildren(...notes);
@@ -250,7 +250,7 @@ const chips = wordOrder.map(index => {
 });
 const gapRows = gaps.map(([before, after], index) => {
   const row = document.createElement('li');
-  const slot = button('вЂ¦', () => {
+  const slot = button('…', () => {
     if (fills[index] !== null) fills[index] = null;
     else if (selectedWord !== null) {
       fills[index] = selectedWord;
@@ -276,7 +276,7 @@ function updateGaps() {
   });
   gapRows.forEach(({slot}, index) => {
     const value = fills[index];
-    slot.textContent = value === null ? 'вЂ¦' : gaps[value][2];
+    slot.textContent = value === null ? '…' : gaps[value][2];
     slot.setAttribute('aria-label', 'Gap ' + (index + 1) + ': ' + (value === null ? 'empty' : slot.textContent));
   });
 }
